@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="title">Welcome to JavaScript</h1>
+
+    <h2 id="test">Some piece of text</h2>
+
+    <button type="button" id="btn">
+        Click me        
+    </button>
+
+    <script>
+        document.getElementById("title").textContent="Hello"
+        document.getElementById("btn").addEventListener("click",function(){
+            alert("Button Clicked")
+        })
+        document.getElementById("test").innerHTML="New text"
+    </script>
+
+</body>
+</html>
