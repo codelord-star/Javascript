@@ -14,12 +14,19 @@
         Click me        
     </button>
 
+    <button type="button" id="msg">
+        Message
+    </button>
+
     <script>
         document.getElementById("title").textContent="Hello"
         document.getElementById("btn").addEventListener("click",function(){
             alert("Button Clicked")
         })
         document.getElementById("test").innerHTML="New text"
+        document.getElementById("msg").addEventListener("click",function(){
+            alert("Here is your message")
+        })
     </script>
 
 </body>
